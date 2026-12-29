@@ -1,0 +1,12 @@
+<resources>
+    <string name="app_name">HeadUnit Diag &amp; Backup</string>
+    <string name="btn_create_backup">Create Backup ZIP</string>
+    <string name="btn_creating_backup">Creating Backup…</string>
+    <string name="btn_start_wifi">Start Wi-Fi Transfer</string>
+    <string name="btn_stop_wifi">Stop Wi-Fi Transfer</string>
+    <string name="qr_placeholder">Tap "Start Wi-Fi Transfer"\nto show QR code &amp; URL</string>
+    <string name="url_idle">http://&lt;device-ip&gt;:8080</string>
+    <string name="status_idle">Server stopped</string>
+    <string name="log_header">DIAGNOSTIC LOG</string>
+    <string name="qr_content_desc">QR code for local Wi-Fi download URL</string>
+</resources>

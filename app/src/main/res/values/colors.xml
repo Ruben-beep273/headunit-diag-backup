@@ -1,0 +1,17 @@
+<resources>
+    <color name="bg_root">#101419</color>
+    <color name="bg_panel">#181E26</color>
+    <color name="bg_terminal">#0B0E12</color>
+    <color name="border_subtle">#2A3442</color>
+    <color name="text_primary">#ECF2F8</color>
+    <color name="text_secondary">#94A3B8</color>
+    <color name="text_url">#38BDF8</color>
+    <color name="text_log">#CFE3F5</color>
+    <color name="btn_primary">#1D6FE2</color>
+    <color name="btn_primary_pressed">#1557B5</color>
+    <color name="btn_secondary">#1F8A5B</color>
+    <color name="btn_secondary_pressed">#166A45</color>
+    <color name="btn_danger">#C83E3B</color>
+    <color name="btn_danger_pressed">#9F2E2B</color>
+    <color name="btn_disabled">#334155</color>
+</resources>
